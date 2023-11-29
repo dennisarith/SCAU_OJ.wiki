@@ -1,1 +1,1 @@
-Welcome to the SCAU_OJ wiki!
+Welcome to the SCAU_OJ！
